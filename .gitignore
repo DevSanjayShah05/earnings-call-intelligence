@@ -1,0 +1,41 @@
+# --- Python / backend ---
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+!frontend/.env.example
+*.egg-info/
+.pytest_cache/
+
+# Raw SEC/Yahoo fetch cache -- large, re-derivable via the fetch scripts.
+# The processed datasets the app actually reads ARE committed:
+#   backend/data/processed/press_releases.json
+#   backend/data/processed/eps_surprises.json
+#   backend/data/processed/dataset.json
+#   backend/data/curated/excerpts.json
+backend/data/cache/
+
+# Hugging Face model weights are cached outside the repo by default
+# (~/.cache/huggingface); nothing large should ever land here, but guard
+# against an accidental local override anyway.
+backend/.hf_cache/
+*.safetensors
+*.bin
+
+# --- Node / frontend ---
+node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Editors / OS ---
+.DS_Store
+.vscode/
+.idea/
+*.swp

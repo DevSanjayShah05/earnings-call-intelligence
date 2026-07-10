@@ -1,0 +1,146 @@
+{
+  "source": "Curated demo sample -- real, publicly reported earnings-call commentary. Sourced from published full-call transcripts (The Motley Fool's fool.com transcript service, which publishes verbatim, freely accessible earnings-call transcripts) and financial news coverage (CNBC). This is DISTINCT from the live EDGAR pipeline (press_releases.json / dataset.json), which pulls 8-K Exhibit 99.1 press-release text directly from SEC EDGAR. Nothing here is invented -- every quote below is attributed to its real speaker, title, and source URL, and can be verified by following the link.",
+  "note": "A small, hand-picked set of quotes chosen because they contain hedging/cautious language, to give the excerpt viewer richer example text than typical EX-99.1 press releases (which are highlights-and-numbers heavy and rarely include a full quote paragraph). Not a systematic or complete sample of each company's communications.",
+  "excerpts": [
+    {
+      "ticker": "AAPL",
+      "speaker": "Tim Cook",
+      "title": "Chief Executive Officer",
+      "quote": "There's just a little less flexibility in the supply chain at the moment for getting more parts.",
+      "context": "On memory-chip supply constraints, reported around Apple's Q2 FY2026 earnings call",
+      "attribution_outlet": "CNBC",
+      "attribution_url": "https://www.cnbc.com/2026/05/01/apple-ceo-warns-of-memory-crunch-well-look-at-a-range-of-options.html",
+      "date": "2026-05-01"
+    },
+    {
+      "ticker": "AMZN",
+      "speaker": "Brian T. Olsavsky",
+      "title": "Chief Financial Officer",
+      "quote": "We do expect a year-over-year cost increase of approximately $1 billion related to Amazon LEO.",
+      "context": "Amazon Q1 2026 earnings call",
+      "attribution_outlet": "The Motley Fool (fool.com earnings call transcript)",
+      "attribution_url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+      "date": "2026-04-29"
+    },
+    {
+      "ticker": "JPM",
+      "speaker": "James Dimon",
+      "title": "Chairman and Chief Executive Officer",
+      "quote": "If there's a credit cycle, I do expect it will be worse than people think relative to the scenario.",
+      "context": "JPMorgan Chase Q1 2026 earnings call",
+      "attribution_outlet": "The Motley Fool (fool.com earnings call transcript)",
+      "attribution_url": "https://www.fool.com/earnings/call-transcripts/2026/04/21/jpmorgan-jpm-q1-2026-earnings-call-transcript/",
+      "date": "2026-04-21"
+    },
+    {
+      "ticker": "JPM",
+      "speaker": "Jeremy Barnum",
+      "title": "Chief Financial Officer",
+      "quote": "I would caution, though, I think it remains fundamentally the case that the biggest single reason that the consumer credit performance is healthy is that the labor market is strong.",
+      "context": "JPMorgan Chase Q1 2026 earnings call",
+      "attribution_outlet": "The Motley Fool (fool.com earnings call transcript)",
+      "attribution_url": "https://www.fool.com/earnings/call-transcripts/2026/04/21/jpmorgan-jpm-q1-2026-earnings-call-transcript/",
+      "date": "2026-04-21"
+    },
+    {
+      "ticker": "MSFT",
+      "speaker": "Amy E. Hood",
+      "title": "Chief Financial Officer",
+      "quote": "We now expect to be capacity constrained through at least the end of our fiscal year, with demand exceeding current infrastructure build-out, resulting in lost revenue opportunities for Azure in fiscal Q1 2026.",
+      "context": "Microsoft Q1 FY2026 earnings call",
+      "attribution_outlet": "The Motley Fool (fool.com earnings call transcript)",
+      "attribution_url": "https://www.fool.com/earnings/call-transcripts/2025/10/29/microsoft-msft-q1-2026-earnings-call-transcript/",
+      "date": "2025-10-29"
+    },
+    {
+      "ticker": "MSFT",
+      "speaker": "Satya Nadella",
+      "title": "Chairman and Chief Executive Officer",
+      "quote": "I do believe we can drive a lot of value for customers with advances in AI models by building these systems.",
+      "context": "Microsoft Q1 FY2026 earnings call",
+      "attribution_outlet": "The Motley Fool (fool.com earnings call transcript)",
+      "attribution_url": "https://www.fool.com/earnings/call-transcripts/2025/10/29/microsoft-msft-q1-2026-earnings-call-transcript/",
+      "date": "2025-10-29"
+    },
+    {
+      "ticker": "SBUX",
+      "speaker": "Cathy R. Smith",
+      "title": "Executive Vice President and Chief Financial Officer",
+      "quote": "We expect coffee to continue to be a headwind, at least through the first half of fiscal 2026.",
+      "context": "Starbucks Q4 FY2025 earnings call, commodity cost outlook",
+      "attribution_outlet": "The Motley Fool (fool.com earnings call transcript)",
+      "attribution_url": "https://www.fool.com/earnings/call-transcripts/2025/10/29/starbucks-sbux-q4-2025-earnings-call-transcript/",
+      "date": "2025-10-29"
+    },
+    {
+      "ticker": "KO",
+      "speaker": "James Quincey",
+      "title": "Chief Executive Officer",
+      "quote": "We believe we will get back to a balance, so call it 50-50.",
+      "context": "Coca-Cola Q4 2025 earnings call",
+      "attribution_outlet": "The Motley Fool (fool.com earnings call transcript)",
+      "attribution_url": "https://www.fool.com/earnings/call-transcripts/2026/02/10/coca-cola-ko-q4-2025-earnings-call-transcript/",
+      "date": "2026-02-10"
+    },
+    {
+      "ticker": "GOOGL",
+      "speaker": "Sundar Pichai",
+      "title": "Chief Executive Officer",
+      "quote": "We are compute constrained in the near term. And as an example, our cloud revenue would have been higher if you were able to meet the demand.",
+      "context": "Alphabet Q1 2026 earnings call",
+      "attribution_outlet": "The Motley Fool (fool.com earnings call transcript)",
+      "attribution_url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/alphabet-googl-q1-2026-earnings-call-transcript/",
+      "date": "2026-04-29"
+    },
+    {
+      "ticker": "NFLX",
+      "speaker": "Gregory Peters",
+      "title": "Co-Chief Executive Officer",
+      "quote": "We will continue to ramp our investment -- still small relative to overall content spend -- based on demonstrated performance and growing returns.",
+      "context": "Netflix Q1 2026 earnings call",
+      "attribution_outlet": "The Motley Fool (fool.com earnings call transcript)",
+      "attribution_url": "https://www.fool.com/earnings/call-transcripts/2026/04/16/netflix-nflx-q1-2026-earnings-call-transcript/",
+      "date": "2026-04-16"
+    },
+    {
+      "ticker": "NVDA",
+      "speaker": "Colette Kress",
+      "title": "Executive Vice President and Chief Financial Officer",
+      "quote": "We expect supply constraints to be the headwind to Gaming in Q1 and beyond.",
+      "context": "NVIDIA Q4 FY2026 earnings call",
+      "attribution_outlet": "The Motley Fool (fool.com earnings call transcript)",
+      "attribution_url": "https://www.fool.com/earnings/call-transcripts/2026/02/25/nvidia-nvda-q4-2026-earnings-call-transcript/",
+      "date": "2026-02-25"
+    },
+    {
+      "ticker": "META",
+      "speaker": "Susan Li",
+      "title": "Chief Financial Officer",
+      "quote": "We continue to monitor active legal and regulatory matters, including headwinds in the EU and the US that could significantly impact our business and financial results.",
+      "context": "Meta Platforms Q1 2026 earnings call",
+      "attribution_outlet": "The Motley Fool (fool.com earnings call transcript)",
+      "attribution_url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/meta-meta-q1-2026-earnings-call-transcript/",
+      "date": "2026-04-29"
+    },
+    {
+      "ticker": "INTC",
+      "speaker": "David Zinsner",
+      "title": "Chief Financial Officer",
+      "quote": "Rising component pricing could limit our revenue opportunity this year, particularly for the client market.",
+      "context": "Intel Q4 2025 earnings call",
+      "attribution_outlet": "The Motley Fool (fool.com earnings call transcript)",
+      "attribution_url": "https://www.fool.com/earnings/call-transcripts/2026/01/23/intel-intc-q4-2025-earnings-call-transcript/",
+      "date": "2026-01-22"
+    },
+    {
+      "ticker": "DIS",
+      "speaker": "Hugh Johnston",
+      "title": "Chief Financial Officer",
+      "quote": "We're mindful of the macro uncertainty consumers are facing, and we're not immune to the impacts, including how a significant further rise in fuel prices from current levels could eventually lead to changes in consumer behavior.",
+      "context": "The Walt Disney Company Q2 FY2026 earnings call",
+      "attribution_outlet": "The Motley Fool (fool.com earnings call transcript)",
+      "attribution_url": "https://www.fool.com/earnings/call-transcripts/2026/05/06/disney-dis-q2-2026-earnings-transcript/",
+      "date": "2026-05-06"
+    }
+  ]
+}
